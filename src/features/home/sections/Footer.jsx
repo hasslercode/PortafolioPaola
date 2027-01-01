@@ -122,9 +122,9 @@ export default function Footer({ onOpenPortfolio }) {
         </div>
 
         <p className="footer-credit">
-          Powered by{' '}
+          {locale === 'en' ? 'Website by' : 'Sitio web por'}{' '}
           <a href="https://www.jamiastudio.com" target="_blank" rel="noopener">
-            jamiastudio.com
+            Jamia Studio
           </a>
         </p>
       </div>
