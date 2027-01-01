@@ -120,6 +120,13 @@ export default function Footer({ onOpenPortfolio }) {
             <Link href="/legal">{footer.legal.notice}</Link>
           </nav>
         </div>
+
+        <p className="footer-credit">
+          Powered by{' '}
+          <a href="https://www.jamiastudio.com" target="_blank" rel="noopener">
+            jamiastudio.com
+          </a>
+        </p>
       </div>
     </footer>
   );
