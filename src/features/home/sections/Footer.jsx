@@ -120,6 +120,13 @@ export default function Footer({ onOpenPortfolio }) {
             <Link href="/legal">{footer.legal.notice}</Link>
           </nav>
         </div>
+
+        <p className="footer-credit">
+          {locale === 'en' ? 'Website by' : 'Sitio web por'}{' '}
+          <a href="https://www.jamiastudio.com" target="_blank" rel="noopener">
+            Jamia Studio
+          </a>
+        </p>
       </div>
     </footer>
   );
